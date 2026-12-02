@@ -296,6 +296,776 @@
     ]
   },
   "kraje": {
+    "6649670": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649670,
+      "nazwa-pozycja": "Antarktyda",
+      "symbol": "AQ",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649672": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649672,
+      "nazwa-pozycja": "Samoa",
+      "symbol": "WS",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649673": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649673,
+      "nazwa-pozycja": "Wallis i Futuna",
+      "symbol": "WF",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649674": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649674,
+      "nazwa-pozycja": "Tuvalu",
+      "symbol": "TV",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649675": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649675,
+      "nazwa-pozycja": "Tonga",
+      "symbol": "TO",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649676": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649676,
+      "nazwa-pozycja": "Tokelau",
+      "symbol": "TK",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649678": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649678,
+      "nazwa-pozycja": "Pitcairn",
+      "symbol": "PN",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649679": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649679,
+      "nazwa-pozycja": "Papua-Nowa Gwinea",
+      "symbol": "PG",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649680": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649680,
+      "nazwa-pozycja": "Palau",
+      "symbol": "PW",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649681": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649681,
+      "nazwa-pozycja": "Wyspy Marshalla",
+      "symbol": "MH",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649682": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649682,
+      "nazwa-pozycja": "Mikronezja",
+      "symbol": "FM",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649684": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649684,
+      "nazwa-pozycja": "Mariany Północne",
+      "symbol": "MP",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649685": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649685,
+      "nazwa-pozycja": "Norfolk",
+      "symbol": "NF",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649686": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649686,
+      "nazwa-pozycja": "Niue",
+      "symbol": "NU",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649687": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649687,
+      "nazwa-pozycja": "Nowa Zelandia",
+      "symbol": "NZ",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649688": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649688,
+      "nazwa-pozycja": "Vanuatu",
+      "symbol": "VU",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649689": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649689,
+      "nazwa-pozycja": "Nowa Kaledonia",
+      "symbol": "NC",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649690": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649690,
+      "nazwa-pozycja": "Nauru",
+      "symbol": "NR",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649691": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649691,
+      "nazwa-pozycja": "Wyspy Heard i McDonalda",
+      "symbol": "HM",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649692": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649692,
+      "nazwa-pozycja": "Guam",
+      "symbol": "GU",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649694": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649694,
+      "nazwa-pozycja": "Kiribati",
+      "symbol": "KI",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649695": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649695,
+      "nazwa-pozycja": "Polinezja Francuska",
+      "symbol": "PF",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649696": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649696,
+      "nazwa-pozycja": "Fidżi",
+      "symbol": "FJ",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649697": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649697,
+      "nazwa-pozycja": "Wyspy Cooka",
+      "symbol": "CK",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649698": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649698,
+      "nazwa-pozycja": "Wyspy Salomona",
+      "symbol": "SB",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649699": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649699,
+      "nazwa-pozycja": "Australia",
+      "symbol": "AU",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649700": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649700,
+      "nazwa-pozycja": "Samoa Amerykańskie",
+      "symbol": "AS",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649701": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649701,
+      "nazwa-pozycja": "Zambia",
+      "symbol": "ZM",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649702": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649702,
+      "nazwa-pozycja": "Burkina Faso",
+      "symbol": "BF",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649703": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649703,
+      "nazwa-pozycja": "Tanzania",
+      "symbol": "TZ",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649704": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649704,
+      "nazwa-pozycja": "Egipt",
+      "symbol": "EG",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649705": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649705,
+      "nazwa-pozycja": "Uganda",
+      "symbol": "UG",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649706": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649706,
+      "nazwa-pozycja": "Tunezja",
+      "symbol": "TN",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649707": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649707,
+      "nazwa-pozycja": "Togo",
+      "symbol": "TG",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649709": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649709,
+      "nazwa-pozycja": "Sudan Południowy",
+      "symbol": "SS",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649710": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649710,
+      "nazwa-pozycja": "Sudan",
+      "symbol": "SD",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649711": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649711,
+      "nazwa-pozycja": "Sahara Zachodnia",
+      "symbol": "EH",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649712": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649712,
+      "nazwa-pozycja": "Zimbabwe",
+      "symbol": "ZW",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649714": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649714,
+      "nazwa-pozycja": "Somalia",
+      "symbol": "SO",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649715": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649715,
+      "nazwa-pozycja": "Sierra Leone",
+      "symbol": "SL",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649716": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649716,
+      "nazwa-pozycja": "Seszele",
+      "symbol": "SC",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649717": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649717,
+      "nazwa-pozycja": "Senegal",
+      "symbol": "SN",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649718": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649718,
+      "nazwa-pozycja": "Wyspy Świętego Tomasza i Książęca",
+      "symbol": "ST",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649720": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649720,
+      "nazwa-pozycja": "Wyspa Świętej Heleny, Wyspa Wniebowstąpienia i Tristan da Cunha",
+      "symbol": "SH",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649721": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649721,
+      "nazwa-pozycja": "Rwanda",
+      "symbol": "RW",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649723": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649723,
+      "nazwa-pozycja": "Gwinea Bissau",
+      "symbol": "GW",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649724": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649724,
+      "nazwa-pozycja": "Nigeria",
+      "symbol": "NG",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649725": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649725,
+      "nazwa-pozycja": "Niger",
+      "symbol": "NE",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649726": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649726,
+      "nazwa-pozycja": "Namibia",
+      "symbol": "NA",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649727": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649727,
+      "nazwa-pozycja": "Mozambik",
+      "symbol": "MZ",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649728": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649728,
+      "nazwa-pozycja": "Maroko",
+      "symbol": "MA",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649729": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649729,
+      "nazwa-pozycja": "Mauritius",
+      "symbol": "MU",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649730": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649730,
+      "nazwa-pozycja": "Mauretania",
+      "symbol": "MR",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649731": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649731,
+      "nazwa-pozycja": "Mali",
+      "symbol": "ML",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649732": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649732,
+      "nazwa-pozycja": "Malawi",
+      "symbol": "MW",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649733": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649733,
+      "nazwa-pozycja": "Madagaskar",
+      "symbol": "MG",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649734": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649734,
+      "nazwa-pozycja": "Libia",
+      "symbol": "LY",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649735": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649735,
+      "nazwa-pozycja": "Liberia",
+      "symbol": "LR",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649736": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649736,
+      "nazwa-pozycja": "Lesotho",
+      "symbol": "LS",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649737": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649737,
+      "nazwa-pozycja": "Kenia",
+      "symbol": "KE",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649738": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649738,
+      "nazwa-pozycja": "Wybrzeże Kości Słoniowej",
+      "symbol": "CI",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649739": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649739,
+      "nazwa-pozycja": "Gwinea",
+      "symbol": "GN",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649740": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649740,
+      "nazwa-pozycja": "Ghana",
+      "symbol": "GH",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649742": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649742,
+      "nazwa-pozycja": "Gabon",
+      "symbol": "GA",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649743": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649743,
+      "nazwa-pozycja": "Dżibuti",
+      "symbol": "DJ",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649744": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649744,
+      "nazwa-pozycja": "Erytrea",
+      "symbol": "ER",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649745": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649745,
+      "nazwa-pozycja": "Etiopia",
+      "symbol": "ET",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649746": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649746,
+      "nazwa-pozycja": "Gwinea Równikowa",
+      "symbol": "GQ",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649747": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649747,
+      "nazwa-pozycja": "Benin",
+      "symbol": "BJ",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649749": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649749,
+      "nazwa-pozycja": "Kongo",
+      "symbol": "CG",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649750": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649750,
+      "nazwa-pozycja": "Demokratyczna Republika Konga",
+      "symbol": "CD",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649751": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649751,
+      "nazwa-pozycja": "Majotta",
+      "symbol": "YT",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649752": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649752,
+      "nazwa-pozycja": "Komory",
+      "symbol": "KM",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649753": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649753,
+      "nazwa-pozycja": "Czad",
+      "symbol": "TD",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649754": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649754,
+      "nazwa-pozycja": "Republika Środkowoafrykańska",
+      "symbol": "CF",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649756": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649756,
+      "nazwa-pozycja": "Kamerun",
+      "symbol": "CM",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
+    "6649757": {
+      "id-przekroj": 1434,
+      "id-wymiar": 734,
+      "nazwa-wymiar": "Kraje towary",
+      "id-pozycja": 6649757,
+      "nazwa-pozycja": "Burundi",
+      "symbol": "BI",
+      "data-poczatku": "1999-01-01",
+      "data-konca": "9999-12-31"
+    },
     "6649758": {
       "id-przekroj": 1434,
       "id-wymiar": 734,
@@ -2054,776 +2824,6 @@
       "nazwa-pozycja": "Nieznany kraj",
       "symbol": "_no",
       "data-poczatku": "1901-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649670": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649670,
-      "nazwa-pozycja": "Antarktyda",
-      "symbol": "AQ",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649672": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649672,
-      "nazwa-pozycja": "Samoa",
-      "symbol": "WS",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649673": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649673,
-      "nazwa-pozycja": "Wallis i Futuna",
-      "symbol": "WF",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649674": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649674,
-      "nazwa-pozycja": "Tuvalu",
-      "symbol": "TV",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649675": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649675,
-      "nazwa-pozycja": "Tonga",
-      "symbol": "TO",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649676": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649676,
-      "nazwa-pozycja": "Tokelau",
-      "symbol": "TK",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649678": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649678,
-      "nazwa-pozycja": "Pitcairn",
-      "symbol": "PN",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649679": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649679,
-      "nazwa-pozycja": "Papua-Nowa Gwinea",
-      "symbol": "PG",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649680": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649680,
-      "nazwa-pozycja": "Palau",
-      "symbol": "PW",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649681": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649681,
-      "nazwa-pozycja": "Wyspy Marshalla",
-      "symbol": "MH",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649682": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649682,
-      "nazwa-pozycja": "Mikronezja",
-      "symbol": "FM",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649684": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649684,
-      "nazwa-pozycja": "Mariany Północne",
-      "symbol": "MP",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649685": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649685,
-      "nazwa-pozycja": "Norfolk",
-      "symbol": "NF",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649686": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649686,
-      "nazwa-pozycja": "Niue",
-      "symbol": "NU",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649687": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649687,
-      "nazwa-pozycja": "Nowa Zelandia",
-      "symbol": "NZ",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649688": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649688,
-      "nazwa-pozycja": "Vanuatu",
-      "symbol": "VU",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649689": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649689,
-      "nazwa-pozycja": "Nowa Kaledonia",
-      "symbol": "NC",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649690": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649690,
-      "nazwa-pozycja": "Nauru",
-      "symbol": "NR",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649691": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649691,
-      "nazwa-pozycja": "Wyspy Heard i McDonalda",
-      "symbol": "HM",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649692": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649692,
-      "nazwa-pozycja": "Guam",
-      "symbol": "GU",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649694": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649694,
-      "nazwa-pozycja": "Kiribati",
-      "symbol": "KI",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649695": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649695,
-      "nazwa-pozycja": "Polinezja Francuska",
-      "symbol": "PF",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649696": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649696,
-      "nazwa-pozycja": "Fidżi",
-      "symbol": "FJ",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649697": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649697,
-      "nazwa-pozycja": "Wyspy Cooka",
-      "symbol": "CK",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649698": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649698,
-      "nazwa-pozycja": "Wyspy Salomona",
-      "symbol": "SB",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649699": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649699,
-      "nazwa-pozycja": "Australia",
-      "symbol": "AU",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649700": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649700,
-      "nazwa-pozycja": "Samoa Amerykańskie",
-      "symbol": "AS",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649701": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649701,
-      "nazwa-pozycja": "Zambia",
-      "symbol": "ZM",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649702": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649702,
-      "nazwa-pozycja": "Burkina Faso",
-      "symbol": "BF",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649703": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649703,
-      "nazwa-pozycja": "Tanzania",
-      "symbol": "TZ",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649704": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649704,
-      "nazwa-pozycja": "Egipt",
-      "symbol": "EG",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649705": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649705,
-      "nazwa-pozycja": "Uganda",
-      "symbol": "UG",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649706": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649706,
-      "nazwa-pozycja": "Tunezja",
-      "symbol": "TN",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649707": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649707,
-      "nazwa-pozycja": "Togo",
-      "symbol": "TG",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649709": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649709,
-      "nazwa-pozycja": "Sudan Południowy",
-      "symbol": "SS",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649710": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649710,
-      "nazwa-pozycja": "Sudan",
-      "symbol": "SD",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649711": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649711,
-      "nazwa-pozycja": "Sahara Zachodnia",
-      "symbol": "EH",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649712": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649712,
-      "nazwa-pozycja": "Zimbabwe",
-      "symbol": "ZW",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649714": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649714,
-      "nazwa-pozycja": "Somalia",
-      "symbol": "SO",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649715": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649715,
-      "nazwa-pozycja": "Sierra Leone",
-      "symbol": "SL",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649716": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649716,
-      "nazwa-pozycja": "Seszele",
-      "symbol": "SC",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649717": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649717,
-      "nazwa-pozycja": "Senegal",
-      "symbol": "SN",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649718": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649718,
-      "nazwa-pozycja": "Wyspy Świętego Tomasza i Książęca",
-      "symbol": "ST",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649720": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649720,
-      "nazwa-pozycja": "Wyspa Świętej Heleny, Wyspa Wniebowstąpienia i Tristan da Cunha",
-      "symbol": "SH",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649721": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649721,
-      "nazwa-pozycja": "Rwanda",
-      "symbol": "RW",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649723": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649723,
-      "nazwa-pozycja": "Gwinea Bissau",
-      "symbol": "GW",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649724": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649724,
-      "nazwa-pozycja": "Nigeria",
-      "symbol": "NG",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649725": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649725,
-      "nazwa-pozycja": "Niger",
-      "symbol": "NE",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649726": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649726,
-      "nazwa-pozycja": "Namibia",
-      "symbol": "NA",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649727": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649727,
-      "nazwa-pozycja": "Mozambik",
-      "symbol": "MZ",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649728": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649728,
-      "nazwa-pozycja": "Maroko",
-      "symbol": "MA",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649729": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649729,
-      "nazwa-pozycja": "Mauritius",
-      "symbol": "MU",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649730": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649730,
-      "nazwa-pozycja": "Mauretania",
-      "symbol": "MR",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649731": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649731,
-      "nazwa-pozycja": "Mali",
-      "symbol": "ML",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649732": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649732,
-      "nazwa-pozycja": "Malawi",
-      "symbol": "MW",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649733": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649733,
-      "nazwa-pozycja": "Madagaskar",
-      "symbol": "MG",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649734": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649734,
-      "nazwa-pozycja": "Libia",
-      "symbol": "LY",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649735": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649735,
-      "nazwa-pozycja": "Liberia",
-      "symbol": "LR",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649736": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649736,
-      "nazwa-pozycja": "Lesotho",
-      "symbol": "LS",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649737": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649737,
-      "nazwa-pozycja": "Kenia",
-      "symbol": "KE",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649738": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649738,
-      "nazwa-pozycja": "Wybrzeże Kości Słoniowej",
-      "symbol": "CI",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649739": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649739,
-      "nazwa-pozycja": "Gwinea",
-      "symbol": "GN",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649740": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649740,
-      "nazwa-pozycja": "Ghana",
-      "symbol": "GH",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649742": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649742,
-      "nazwa-pozycja": "Gabon",
-      "symbol": "GA",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649743": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649743,
-      "nazwa-pozycja": "Dżibuti",
-      "symbol": "DJ",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649744": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649744,
-      "nazwa-pozycja": "Erytrea",
-      "symbol": "ER",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649745": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649745,
-      "nazwa-pozycja": "Etiopia",
-      "symbol": "ET",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649746": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649746,
-      "nazwa-pozycja": "Gwinea Równikowa",
-      "symbol": "GQ",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649747": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649747,
-      "nazwa-pozycja": "Benin",
-      "symbol": "BJ",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649749": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649749,
-      "nazwa-pozycja": "Kongo",
-      "symbol": "CG",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649750": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649750,
-      "nazwa-pozycja": "Demokratyczna Republika Konga",
-      "symbol": "CD",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649751": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649751,
-      "nazwa-pozycja": "Majotta",
-      "symbol": "YT",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649752": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649752,
-      "nazwa-pozycja": "Komory",
-      "symbol": "KM",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649753": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649753,
-      "nazwa-pozycja": "Czad",
-      "symbol": "TD",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649754": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649754,
-      "nazwa-pozycja": "Republika Środkowoafrykańska",
-      "symbol": "CF",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649756": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649756,
-      "nazwa-pozycja": "Kamerun",
-      "symbol": "CM",
-      "data-poczatku": "1999-01-01",
-      "data-konca": "9999-12-31"
-    },
-    "6649757": {
-      "id-przekroj": 1434,
-      "id-wymiar": 734,
-      "nazwa-wymiar": "Kraje towary",
-      "id-pozycja": 6649757,
-      "nazwa-pozycja": "Burundi",
-      "symbol": "BI",
-      "data-poczatku": "1999-01-01",
       "data-konca": "9999-12-31"
     }
   },
